@@ -1,0 +1,11 @@
+{
+  "proxyLimitKB": 1024,
+  "redlineKB": 780,
+  "warnKB": 680,
+  "milestonesKB": [250, 500, 680],
+  "mediaLimitKB": 250,
+  "enableToast": true,
+  "enableModelWarningCard": true,
+  "toastCooldownSeconds": 20,
+  "language": "zh"
+}

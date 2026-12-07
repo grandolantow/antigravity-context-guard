@@ -1,0 +1,34 @@
+{
+  "file-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "read_file|view_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./hooks/file_guard.ps1",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "context-lock": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./hooks/context_lock.ps1",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./hooks/context_lock.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}

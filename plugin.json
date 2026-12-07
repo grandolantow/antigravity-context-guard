@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-context-guard",
+  "displayName": "Context Guard (Anti-403)",
+  "version": "1.0.0",
+  "author": {
+    "name": "grandolantow",
+    "url": "https://github.com/grandolantow"
+  },
+  "homepage": "https://github.com/grandolantow/antigravity-context-guard",
+  "repository": "https://github.com/grandolantow/antigravity-context-guard",
+  "description": "Guards Antigravity conversations against corporate proxy HTTP 403 upload size limits (e.g. 1 MB POST cap) with real-time payload estimation, tiered progress alerts, Windows toast notifications, and automatic braking before /compact.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my current conversation payload usage and remaining headroom before /compact",
+    "Customize Context Guard proxy limit, warning milestones, or toast settings",
+    "Run Context Guard self-tests and verify hooks are working properly"
+  ]
+}

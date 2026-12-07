@@ -1,0 +1,12 @@
+# Local runtime state & user-specific overrides
+hooks/state/
+state/
+config.json
+*.log
+*.tmp
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
